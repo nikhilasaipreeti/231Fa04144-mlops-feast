@@ -1,7 +1,6 @@
 # 231Fa04144-mlops-feast
-# dataset Feature Store Using Feast
-## Student Details
-
+# Dataset Feature Store Using Feast
+## Student Detail:
 **Name:** D.Nikhila sai pretti
 **Register Number:**231Fa04144
 **Section:** 15
